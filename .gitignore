@@ -1,0 +1,15 @@
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+~$*.docx
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Credenciales (nunca versionar contraseñas)
+.env
+*.cnf
